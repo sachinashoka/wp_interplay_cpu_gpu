@@ -1,0 +1,136 @@
+% main.tex - Whitepaper driver (multi-file project)
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{xcolor}
+\definecolor{infosysblue}{HTML}{007CC3}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={The Interplay of CPU & GPU Architecture, Memory Hierarchy, and OS Kernel in Modern Computing and the AI World},
+  pdfauthor={Sachin Mallade},
+  colorlinks=true, linkcolor=infosysblue, urlcolor=infosysblue, citecolor=infosysblue,
+  pdfencoding=auto
+}
+\usepackage{tocloft}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries}{\thesection\ ---}{1em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{1em}{}
+
+% Header/footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small Modern Compute \& AI Architecture}
+\fancyfoot[C]{\small \thepage}
+\fancyfoot[R]{\small © 2025 Sachin Mallade}
+\renewcommand{\headrulewidth}{0pt}
+
+% Figure placeholder macro (used in sections)
+\newcommand{\figplaceholder}[2]{
+  \begin{figure}[H]
+    \centering
+    \fbox{%
+      \begin{minipage}[c][5cm][c]{0.9\linewidth}
+        \centering
+        \textbf{[Figure: #1]}\\[6pt]
+        \small #2
+      \end{minipage}
+    }
+    \caption*{\small Figure: #1 --- #2}
+  \end{figure}
+}
+
+% Document metadata
+\title{\vspace{-1cm}\Huge\bfseries The Interplay of CPU \& GPU Architecture, Memory Hierarchy, and OS Kernel\\[6pt] in Modern Computing and the AI World}
+\author{Sachin Mallade \\ \normalsize Version 3.0 --- 2025}
+\date{}
+
+\begin{document}
+
+% Title page
+\begin{titlepage}
+  \centering
+  \vspace*{1cm}
+  {\Huge\bfseries The Interplay of CPU \& GPU Architecture, Memory Hierarchy,\\ and OS Kernel in Modern Computing and the AI World\par}
+  \vspace{1.25cm}
+  {\Large\itshape A Full-Stack Exploration of Modern Computing Systems Across Hardware, OS, Vector Databases, RAG, and Distributed Multi-GPU Inference\par}
+  \vfill
+  {\Large Author: Sachin Mallade\par}
+  \vspace{6pt}
+  {\large Version 3.0 --- 2025\par}
+  \vspace{1cm}
+  \rule{\linewidth}{1.2pt}\\[6pt]
+  {\small Prepared for internal review and technical publication.}\par
+  \vspace{1cm}
+  {\footnotesize © 2025 Sachin Mallade. All rights reserved.}\par
+\end{titlepage}
+
+% Preface & Acknowledgements
+\input{preface.tex}
+\input{acknowledgements.tex}
+
+% Front matter
+\cleardoublepage
+\pagenumbering{roman}
+\setcounter{tocdepth}{2}
+\tableofcontents
+\newpage
+
+\input{frontmatter/abstract.tex}
+\input{frontmatter/exec_summary.tex}
+\input{frontmatter/key_takeaways.tex}
+
+\cleardoublepage
+\listoffigures
+\listoftables
+\newpage
+
+% Main body
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% Sections (each is a separate file)
+\input{sections/section01.tex}
+\input{sections/section02.tex}
+\input{sections/section03.tex}
+\input{sections/section04.tex}
+\input{sections/section05.tex}
+\input{sections/section06.tex}
+\input{sections/section07.tex}
+\input{sections/section08.tex}
+\input{sections/section09.tex}
+\input{sections/section10.tex}
+\input{sections/section11.tex}
+\input{sections/section12.tex}
+\input{sections/section13.tex}
+\input{sections/section14.tex}
+\input{sections/section15.tex}
+\input{sections/section16.tex}
+\input{sections/section17.tex}
+\input{sections/section18.tex}
+\input{sections/section19.tex}
+\input{sections/section19_5.tex}
+\input{sections/section20.tex}
+\input{sections/section21.tex}
+\input{sections/section21_7.tex}
+\input{sections/section22.tex}
+\input{sections/section23.tex}
+
+% Glossary, Acronyms, References
+\clearpage
+\input{glossary.tex}
+\input{acronyms.tex}
+
+\clearpage
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}
+

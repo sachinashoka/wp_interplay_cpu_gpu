@@ -1,0 +1,16 @@
+\section{GPU Architecture Fundamentals}
+\label{sec:gpu}
+
+GPUs are throughput-oriented engines designed for massive parallelism. Key concepts include the SIMT model, warps/wavefronts, shared memory, tensor/matrix execution units, and high-bandwidth on-board memory.
+
+\subsection{Parallel Execution and Warps}
+GPUs run thousands of threads in lockstep groups called warps. Divergence within a warp causes serialization and reduces efficiency.
+
+\subsection{Memory Hierarchy}
+GPU memory hierarchy includes registers, shared memory/L1, L2 caches, and global memory (HBM). Memory coalescing and occupancy influence performance.
+
+\subsection{Tensor Units and Mixed Precision}
+Dedicated tensor units accelerate matrix math and mixed precision operations, which are central to modern transformers and other neural architectures.
+
+\figplaceholder{GPU SM and Tensor Core Layout}{SM, warp concept, HBM channels and tensor core blocks}
+

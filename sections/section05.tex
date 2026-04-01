@@ -1,0 +1,13 @@
+\section{Memory \& Storage Hierarchy}
+\label{sec:memory}
+
+Memory hierarchy is a primary performance determinant. The stack includes registers, caches (L1/L2/L3), DRAM, HBM, NVMe, and archival stores. Each layer trades latency for capacity.
+
+\subsection{NUMA and Locality}
+NUMA-awareness ensures better latency and bandwidth by keeping CPU threads and their memory local to the same socket.
+
+\subsection{Storage Tiers}
+Hot data belongs in NVMe/RAM, warm data in SSD, and cold archives in object storage.
+
+\figplaceholder{Memory Pyramid}{Registers, L1-L3, DRAM, HBM, NVMe tiers and typical latencies}
+

@@ -1,0 +1,13 @@
+\section{OS Kernel Architecture}
+\label{sec:kernel}
+
+The kernel manages scheduling, memory, device I/O, and privilege separation. Kernel configurations (cgroups, hugepages, IOMMU) and scheduler choices directly affect latency, stability, and isolation for AI services.
+
+\subsection{Scheduling}
+Optimizing scheduler behavior via CPU isolation, affinity, and tick tuning reduces jitter.
+
+\subsection{Virtual Memory}
+Page faults during runtime cause large latency spikes; hugepages and pre-faulting mitigate this.
+
+\figplaceholder{Kernel Subsystems}{Scheduler, memory manager, device drivers and I/O stacks}
+

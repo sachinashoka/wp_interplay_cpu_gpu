@@ -1,0 +1,22 @@
+\section{CPU Architecture Fundamentals}
+\label{sec:cpu}
+
+Modern CPUs are complex microarchitectures optimized for a mix of low-latency control-flow and throughput-oriented workloads. Key concepts that matter for AI workloads include pipeline depth, in-order vs out-of-order execution, branch prediction, speculative execution, instruction-level parallelism (ILP), vector extensions, and cache hierarchies.
+
+\subsection{Pipeline and Instruction Processing}
+A pipeline is a sequence of stages that execute instructions in overlapping fashion. Typical stages include fetch, decode, rename, dispatch, execute, writeback and retire. Deep pipelines increase clock speed but raise misprediction penalties.
+
+\subsection{Out-of-Order Execution}
+Out-of-order execution allows instructions to be executed as soon as operands are available. Components include the reorder buffer (ROB), reservation stations, load/store queues, and register renaming logic.
+
+\subsection{Branch Prediction and Speculation}
+Branch prediction reduces pipeline flushes. Types include static heuristics and dynamic history-based predictors. Speculative execution executes predicted paths, incurring rollback costs on misprediction.
+
+\subsection{SIMD and Vector Extensions}
+Vector instruction sets allow parallel processing of multiple data elements — essential for preprocessing and numeric transforms.
+
+\subsection{Cache Hierarchies}
+Multi-level caches (L1/L2/L3) reduce main memory latency. Cache misses escalate latency significantly and must be minimized by cache-aware data structures.
+
+\figplaceholder{CPU Pipeline \& Cache Hierarchy}{Instruction fetch/decode/execute stages; L1/L2/L3 interplay}
+
